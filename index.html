@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      background-color: antiquewhite;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .container {
+      background-color: white;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 1100px;
+      height: 600px;
+      margin-top: 120px;
+      position: relative;
+    }
+
+    .header {
+      display: flex;
+      flex-direction: row;
+      justify-content: space-between;
+      width: 1050px;
+      position: absolute;
+      top: 20px;
+      left: 10px;
+    }
+
+    .headright {
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      width: 450px;
+    }
+
+    .left img {
+      width: 350px;
+      margin-left: 200px;
+    }
+
+    .logorow {
+      width: 70px;
+      margin-top: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: row;
+      gap: 30px;
+      margin-left: 150px;
+    }
+
+    .logorow img {
+      width: 70px;
+    }
+
+    .rightcentr {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-around;
+      gap: 30px;
+      font-family: sans-serif;
+    }
+
+    .btn button {
+      background-color: black;
+      color: white;
+      border: none;
+      padding: 15px;
+      width: 150px;
+      border-radius: 10px;
+      font-size: large;
+    }
+  </style>
+  <body>
+    <div class="container">
+      <div class="right">
+        <div class="header">
+          <div class="headright">
+            <img src="/images/logo.svg" />
+            <a href="#">Features <img src="/images/icon-arrow-down.svg" /></a>
+            <a href="#">Company <img src="/images/icon-arrow-down.svg" /></a>
+            <a href="#">Careers</a>
+            <a href="#">About</a>
+          </div>
+          <div class="headleft">
+            <a href="#">Login</a>
+            <a href="#">Register</a>
+          </div>
+        </div>
+        <div class="rightcentr">
+          <h1>Make <br />remote work</h1>
+          <span style="color: hsl(0, 0%, 41%)"
+            >Get your team in sync, no matter your location.<br />
+            Streamline processes, create team rituals, and<br />
+            watch productivity soar.</span
+          >
+          <div class="btn">
+            <button>Learn More</button>
+          </div>
+          <div class="logorow">
+            <img src="/images/client-databiz.svg" />
+            <img src="/images/client-audiophile.svg" />
+            <img src="/images/client-meet.svg" />
+            <img src="/images/client-maker.svg" />
+          </div>
+        </div>
+      </div>
+      <div class="left">
+        <img src="/images/image-hero-desktop.png" />
+      </div>
+    </div>
+  </body>
+</html>
